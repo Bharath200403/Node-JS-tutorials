@@ -1,0 +1,31 @@
+{
+  "name": "express_routing",
+  "version": "1.0.0",
+  "description": "routing and middleware tutorial",
+  "homepage": "https://github.com/gitdagray/express_middleware#readme",
+  "bugs": {
+    "url": "https://github.com/gitdagray/express_middleware/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gitdagray/express_middleware.git"
+  },
+  "license": "ISC",
+  "author": "Bharath C O",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "date-fns": "^4.1.0",
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

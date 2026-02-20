@@ -1,0 +1,21 @@
+-- nodemon install --
+npm i nodemon -g
+
+-- executing with nodemon --
+nodemon index.js
+
+-- Initializing npm --
+npm init -y (default)
+npm init
+
+-- install specific packages to dependencies --
+npm i pack-name
+ex: npm i date-fns
+
+-- adding dev dependencies to package.json --
+npm i nodemon(any-package) -D
+
+-- uninstalling dependencies --
+npm uninstall nodemon(any-pack) -D //(dev dependency)
+npm rm nodemon
+

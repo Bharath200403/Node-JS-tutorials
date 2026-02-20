@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Express App | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      header {
+        padding: 20px;
+        text-align: center;
+        background: rgba(0, 0, 0, 0.2);
+      }
+
+      nav {
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: #ffd700;
+      }
+
+      main {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 40px;
+        border-radius: 10px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+
+      footer {
+        text-align: center;
+        padding: 15px;
+        background: rgba(0, 0, 0, 0.2);
+      }
+
+      button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background: #ffd700;
+        font-weight: bold;
+        margin-top: 15px;
+      }
+
+      button:hover {
+        background: #ffcc00;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>🚀 Welcome to My Express App</h1>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/new-page">New Page</a>
+        <a href="/hello">Hello</a>
+        <a href="/chain">Chain</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="card">
+        <h2>Hello Bharath 👋</h2>
+        <p>This is your Express.js Home Page.</p>
+        <p>Your backend server is running successfully!</p>
+        <button onclick="showMessage()">Click Me</button>
+      </div>
+    </main>
+
+    <footer>&copy; 2026 Bharath C O | Built with Node.js & Express</footer>
+
+    <script>
+      function showMessage() {
+        alert("Your Express server is working perfectly! 🎉");
+      }
+    </script>
+  </body>
+</html>

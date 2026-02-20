@@ -1,0 +1,14 @@
+20260217	16:36:54	8e0c6204-f1cd-430f-ae13-b3aee0a9fcb3	Error: ENOENT: no such file or directory, stat 'D:\MyLearning\Full Stack Development\Node\Routing\routes\views\index.html'
+20260218	10:58:49	37ce2a4f-8791-4912-9fe1-81a04ac91e7a	Error: ENOENT: no such file or directory, stat 'D:\MyLearning\Full Stack Development\Node\MVC\views\home.html'
+20260219	11:15:10	66c5b7ea-2df6-4f41-b78b-533c7111c24e	Error: ENOENT: no such file or directory, open 'D:\MyLearning\Full Stack Development\Node\jwt_authentication\mode\users.json'
+20260219	11:21:10	2a46011f-4e7d-45b0-8861-0cb5b5927280	SyntaxError: Unexpected token 'e', "eyJhbGciOi"... is not valid JSON
+20260219	11:22:10	0d084188-e0a5-409a-829f-e176d78c63b2	SyntaxError: Unexpected token 'e', "eyJhbGciOi"... is not valid JSON
+20260219	11:22:13	a4fe045d-21f9-4a40-aac9-d91d02f261e7	SyntaxError: Unexpected token 'e', "eyJhbGciOi"... is not valid JSON
+20260219	13:33:33	07e8dc7b-d602-4425-a52d-af43a9b3d760	Error: Not allowed by CORS
+20260219	13:33:35	e3ae62c9-5a18-4d50-b35a-af51b502d193	Error: Not allowed by CORS
+20260219	13:33:45	4b682ceb-a0f8-4982-aeb5-f476fed09d0c	Error: Not allowed by CORS
+20260219	13:34:40	29f3debe-907f-4a14-b110-c45b8e4aed45	TypeError: Cannot destructure property 'user' of 'req.body' as it is undefined.
+20260219	13:36:11	7b055e90-5cf9-4356-b5cb-52a7805b6c47	TypeError: Cannot destructure property 'user' of 'req.body' as it is undefined.
+20260219	13:36:51	7c9e369b-62d4-4e0c-8ae2-8fe781e1079f	TypeError: Cannot destructure property 'user' of 'req.body' as it is undefined.
+20260219	13:37:17	1320cdad-a1bf-4900-9a13-70d053c68bf2	Error: Not allowed by CORS
+20260220	11:23:43	823d9444-1421-4fac-a4a8-8d3d89736e43	SyntaxError: Unexpected token 'e', "eyJhbGciOi"... is not valid JSON

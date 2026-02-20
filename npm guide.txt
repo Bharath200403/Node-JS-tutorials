@@ -1,0 +1,175 @@
+📦 1️⃣ Project Setup
+Initialize a project
+npm init
+
+Skip questions:
+
+npm init -y
+📥 2️⃣ Installing Packages
+Install dependency
+npm install express
+
+Shortcut:
+
+npm i express
+Install dev dependency
+npm install nodemon --save-dev
+
+Shortcut:
+npm i nodemon -D
+
+Install specific version
+npm install express@4.19.2
+
+Install latest version
+npm install express@latest
+
+🔄 3️⃣ Updating Packages
+Check outdated packages
+npm outdated
+
+Update within version range
+npm update
+
+Update specific package
+npm update express
+
+Update package.json to latest versions
+npx npm-check-updates -u
+npm install
+
+❌ 4️⃣ Removing Packages
+npm uninstall express
+
+Shortcut:
+
+npm remove express
+
+Remove dev dependency:
+npm uninstall nodemon -D
+
+Shortcut:
+npm remove -D nodemon
+
+🧹 5️⃣ Clean Install (Very Important 🔥)
+
+Delete node_modules manually or:
+
+Windows:
+
+rmdir /s /q node_modules
+
+Mac/Linux:
+
+rm -rf node_modules
+
+Then reinstall:
+
+npm install
+
+Clean reinstall (best practice for production):
+
+npm ci
+
+👉 npm ci is faster and uses exact versions from package-lock.json
+
+📜 6️⃣ Running Scripts
+
+Inside package.json:
+
+"scripts": {
+  "start": "node server.js",
+  "dev": "nodemon server.js"
+}
+
+Run script:
+
+npm run dev
+
+Special case:
+
+npm start
+
+(No need for run)
+
+📦 7️⃣ Versioning
+Check version
+npm -v
+Update npm globally
+npm install -g npm
+🌍 8️⃣ Global Packages
+
+Install globally:
+
+npm install -g nodemon
+
+List global packages:
+
+npm list -g --depth=0
+
+Uninstall global:
+
+npm uninstall -g nodemon
+🔎 9️⃣ Inspect Dependencies
+
+Show dependency tree:
+
+npm list
+
+Show specific:
+
+npm list express
+🔐 🔟 Semantic Versioning (VERY IMPORTANT)
+
+Example:
+
+"express": "^4.19.2"
+
+🚀 1️⃣1️⃣ Production Best Practices
+
+For deployment:
+
+npm ci --only=production
+
+Or:
+
+npm install --production
+🐛 1️⃣2️⃣ Fix Common Errors
+
+Clear cache:
+
+npm cache clean --force
+
+Rebuild:
+
+npm rebuild
+
+Audit vulnerabilities:
+
+npm audit
+
+Fix automatically:
+
+npm audit fix
+🧠 Pro-Level Commands (As You Grow)
+
+Install all packages from package.json:
+
+npm install
+
+Create lockfile only:
+
+npm install --package-lock-only
+
+Check dependency size:
+
+npm install -g npm-check
+npm-check
+⚔️ npm vs npx
+Command	Purpose
+npm	Install packages
+npx	Run packages without installing globally
+
+Example:
+
+npx create-react-app myapp

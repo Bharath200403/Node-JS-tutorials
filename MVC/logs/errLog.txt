@@ -1,0 +1,2 @@
+20260217	16:36:54	8e0c6204-f1cd-430f-ae13-b3aee0a9fcb3	Error: ENOENT: no such file or directory, stat 'D:\MyLearning\Full Stack Development\Node\Routing\routes\views\index.html'
+20260218	10:58:49	37ce2a4f-8791-4912-9fe1-81a04ac91e7a	Error: ENOENT: no such file or directory, stat 'D:\MyLearning\Full Stack Development\Node\MVC\views\home.html'
